@@ -1,1 +1,1 @@
-![paper](https://images.unsplash.com/photo-1573812195421-50a396d17893?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1868&q=80)
+![paper](https://www.flickr.com/photos/193556301@N03/?)
