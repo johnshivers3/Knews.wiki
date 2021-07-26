@@ -1,1 +1,1 @@
-![paper](https://www.flickr.com/photos/193556301@N03/51338619215/in/dateposted-public/)
+![paper](https://live.staticflickr.com/65535/51338619215_e28e7dd29c_c.jpg)
