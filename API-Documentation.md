@@ -1,0 +1,56 @@
+## Users
+
+### GET /api/users/:userId 
+   * return specific user
+
+### GET /api/users 
+   * returns a list of users
+
+### POST /api/users 
+   * sign up user
+
+## Session
+### POST /api/session 
+   * login
+
+### DELETE /api/session 
+   * logout
+
+## User Preferences
+### POST /api/pref/:userId
+   * associate topic to user in database
+
+### GET /api/pref/:userId/
+   * get topics to associated with user
+
+### GET /api/pref/:userId/:followId
+   * get specific topic associated with user
+
+### DELETE /api/pref/:userId/:followId
+   * get topics to associated with user
+
+## Followed Topics
+### POST /api/pref/:userId
+   * associate topic to user in database
+
+### GET /api/follows/:userId/
+   * get topics to associated with user
+
+### GET /api/follows/:userId/:followId
+   * get specific topic associated with user
+
+### DELETE /api/follows/:userId/:followId
+   * get topics to associated with user
+
+## Saved Articles
+### POST /api/saved/:userId
+   * associate article to user in database
+
+### GET /api/saved/:userId/
+   * get article to associated with user
+
+### GET /api/saved/:userId/:savedId
+   * get specific article associated with user
+
+### DELETE /api/saved/:userId/:savedId
+   * get articles to associated with user
