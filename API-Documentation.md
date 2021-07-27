@@ -1,3 +1,14 @@
+## Search
+
+### GET /api/search/:query 
+   * returns results of query input from news api
+
+### GET /search/top-headlines
+   * return top headlines
+
+### POST /api/users 
+   * sign up user
+
 ## Users
 
 ### GET /api/users/:userId 
