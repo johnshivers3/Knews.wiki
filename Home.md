@@ -2,8 +2,8 @@ Welcome to the Knews wiki!
 
 ## [API Documentation](https://github.com/johnshivers3/Knews/wiki/API-Documentation)
 
-## [API Documentation](https://github.com/johnshivers3/Knews/wiki/API-Documentation)
+## [Database Schema](https://github.com/johnshivers3/Knews/wiki/Database-Schema)
 
-## [API Documentation](https://github.com/johnshivers3/Knews/wiki/API-Documentation)
+## [Feature List](https://github.com/johnshivers3/Knews/wiki/Feature-List)
 
-## [API Documentation](https://github.com/johnshivers3/Knews/wiki/API-Documentation)
+## [Wireframes](https://github.com/johnshivers3/Knews/wiki/Wireframes)
