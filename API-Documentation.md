@@ -39,7 +39,7 @@
    * get specific topic associated with user
 
 ### DELETE /api/pref/:userId/:followId
-   * get topics to associated with user
+   * delete topics to associated with user
 
 ## Followed Topics
 ### POST /api/follows/:userId
@@ -52,7 +52,7 @@
    * get specific topic associated with user
 
 ### DELETE /api/follows/:userId/:followId
-   * get topics to associated with user
+   * delete topics to associated with user
 
 ## Saved Articles
 ### POST /api/saved/:userId
@@ -65,4 +65,4 @@
    * get specific article associated with user
 
 ### DELETE /api/saved/:userId/:savedId
-   * get articles to associated with user
+   * delete articles to associated with user
