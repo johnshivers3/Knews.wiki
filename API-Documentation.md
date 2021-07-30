@@ -42,7 +42,7 @@
    * get topics to associated with user
 
 ## Followed Topics
-### POST /api/pref/:userId
+### POST /api/follows/:userId
    * associate topic to user in database
 
 ### GET /api/follows/:userId/
