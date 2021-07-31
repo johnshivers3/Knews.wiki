@@ -32,7 +32,7 @@
 ### POST /api/pref/:userId
    * associate topic to user in database
 
-### GET /api/pref/:userId/
+### GET /api/pref/:userId
    * get topics to associated with user
 
 ### GET /api/pref/:userId/:followId
@@ -45,7 +45,7 @@
 ### POST /api/follows/:userId
    * associate topic to user in database
 
-### GET /api/follows/:userId/
+### GET /api/follows/:userId
    * get topics to associated with user
 
 ### GET /api/follows/:userId/:followId
@@ -58,7 +58,7 @@
 ### POST /api/saved/:userId
    * associate article to user in database
 
-### GET /api/saved/:userId/
+### GET /api/saved/:userId
    * get article to associated with user
 
 ### GET /api/saved/:userId/:savedId
