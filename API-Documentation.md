@@ -29,40 +29,37 @@
    * logout
 
 ## User Preferences
-### POST /api/pref/:userId
-   * associate topic to user in database
+### POST /api/pref/
+   * associate preferences to user in database
 
-### GET /api/pref/:userId
-   * get topics to associated with user
+### GET /api/pref/
+   * get preferences to associated with user
 
-### GET /api/pref/:userId/:followId
-   * get specific topic associated with user
-
-### DELETE /api/pref/:userId/:followId
+### DELETE /api/pref/:followId
    * delete topics to associated with user
 
 ## Followed Topics
-### POST /api/follows/:userId
+### POST /api/follows/
    * associate topic to user in database
 
-### GET /api/follows/:userId
+### GET /api/follows/
    * get topics to associated with user
 
-### GET /api/follows/:userId/:followId
+### GET /api/follows/:followId/
    * get specific topic associated with user
 
-### DELETE /api/follows/:userId/:followId
+### DELETE /api/follows/:followId/
    * delete topics to associated with user
 
 ## Saved Articles
-### POST /api/saved/:userId
+### POST /api/saved/
    * associate article to user in database
 
-### GET /api/saved/:userId
+### GET /api/saved/
    * get article to associated with user
 
-### GET /api/saved/:userId/:savedId
+### GET /api/saved/:savedId
    * get specific article associated with user
 
-### DELETE /api/saved/:userId/:savedId
+### DELETE /api/saved/:savedId
    * delete articles to associated with user
