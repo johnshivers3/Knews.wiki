@@ -3,6 +3,7 @@
 ### News Feed
   - feed of top stories displayed by default.
   - if user has established _preferences_ the news stories will be filtered as preferred
+## GET /results
 
 ### Search
   - User can enter a query string to refine the _articles_ in the _feed_.
